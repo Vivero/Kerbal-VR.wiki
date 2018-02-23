@@ -30,7 +30,7 @@ Okay guys and gals let's do this with baby steps:
 
 ![KerbalVR openvr_api.dll](https://imgur.com/43FPq4L.png)
 
-6. Type in or browse to the root directory of your KSP installation. In my case, it's `C:\KSP_113\`, on Steam installations, you might find this somewhere in `C:\Program Files (x86)\Steam\steamapps\common\`, I don't actually know. Hit **OK**.
+6. Type in or browse to the root directory of your KSP installation. In my case, it's `C:\KSP_113\`. If your KSP is installed through Steam, you might find this somewhere in `C:\Program Files (x86)\Steam\steamapps\common\`, I don't actually know. Hit **OK**.
 
 ![KerbalVR extract openvr_api.dll](https://imgur.com/jQKI3hz.png)
 
@@ -38,11 +38,11 @@ Okay guys and gals let's do this with baby steps:
 
 ![KerbalVR GameData](https://imgur.com/wghNWsO.png)
 
-8. Type in or browse to the root directory of your KSP installation. In my case, it's `C:\KSP_113\`, on Steam installations, you might find this somewhere in `C:\Program Files (x86)\Steam\steamapps\common\`, I don't actually know. Hit **OK**.
+8. Type in or browse to the root directory of your KSP installation. In my case, it's `C:\KSP_113\`. If your KSP is installed through Steam, you might find this somewhere in `C:\Program Files (x86)\Steam\steamapps\common\`, I don't actually know. Hit **OK**.
 
 ![KerbalVR extract GameData](https://imgur.com/7dwA6Bz.png)
 
-9. Let's verify everything is correctly installed! Open up a File Explorer window, and navigate to the root of your KSP installation. Check to make sure you see `openvr_api.dll` here.
+9. **Let's verify everything is correctly installed!** Open up a File Explorer window, and navigate to the root of your KSP installation. Check to make sure you see `openvr_api.dll` here.
 
 ![Verify openvr_api.dll](https://imgur.com/7f1wpiC.png)
 
