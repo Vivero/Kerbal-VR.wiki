@@ -34,7 +34,7 @@ Okay guys and gals let's do this with baby steps:
 
 ![KerbalVR extract openvr_api.dll](https://imgur.com/jQKI3hz.png)
 
-7. Go back to the zip file and select the GameData folder. Hit **Extract**.
+7. Go back to the zip file and select the `GameData` folder. Hit **Extract**.
 
 ![KerbalVR GameData](https://imgur.com/wghNWsO.png)
 
