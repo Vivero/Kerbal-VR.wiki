@@ -6,6 +6,8 @@ We'll be using the following setup:
 * Kerbal Space Program 64-bit (version 1.1.3)
 * HTC Vive with SteamVR beta (version 1519061910)
 
+If you're running 32-bit, your mileage may vary. I didn't bother testing with 32-bit. But give it a try.
+
 # Installation Guide
 
 Okay guys and gals let's do this with baby steps:
