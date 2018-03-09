@@ -1,3 +1,7 @@
+# NOTE: the guide is currently being updated for KSP v1.4!
+
+----
+
 # Setup
 
 We'll be using the following setup:
