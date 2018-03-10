@@ -1,3 +1,5 @@
+_Instructions for KerbalVR v2.0.3 and above._
+
 # Setup
 
 We'll be using the following setup:
