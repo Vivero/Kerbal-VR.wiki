@@ -88,3 +88,7 @@ Okay guys and gals let's do this with baby steps:
 ![IVA mode](https://imgur.com/wSDeWjE.png)
 
 That's it. If these steps didn't work for you, I don't know how to help you. Good luck!
+
+----
+
+**Note:** While VR is enabled, the regular Kerbal Space Program window on your PC monitor will appear to be hung and locked up, maybe rendering funny things, although the interface still responds. This is **intended behavior** in order to improve VR performance.
