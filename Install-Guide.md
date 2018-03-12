@@ -1,4 +1,4 @@
-_Instructions for KerbalVR v2.0.3 and above._
+_Instructions for KerbalVR v2.2.0 and above._
 
 # Setup
 
@@ -79,8 +79,12 @@ Okay guys and gals let's do this with baby steps:
 
 ![Enter IVA](https://imgur.com/8jEN6Vf.png)
 
-17. On your keyboard, press `Y`. You may or may not notice the screen locks up for a hot second. Your headset should now be showing the IVA view.
+17. Press the Kerbal VR application launcher button on the top-right of the screen. The button with the HTC Vive logo.
 
-![IVA mode](https://imgur.com/3tgJhO5.png)
+![Launch app](https://imgur.com/QSkFg27.png)
+
+18. On the KerbalVR GUI, press the `Enable VR` button. Your headset should now be showing the IVA view.
+
+![IVA mode](https://imgur.com/wSDeWjE.png)
 
 That's it. If these steps didn't work for you, I don't know how to help you. Good luck!
