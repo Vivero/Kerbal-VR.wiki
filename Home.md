@@ -1,4 +1,4 @@
-Welcome to the Kerbal-VR wiki!
+Welcome to the KerbalVR wiki!
 
 For installation and usage instructions, see the [[Install Guide]].
 
