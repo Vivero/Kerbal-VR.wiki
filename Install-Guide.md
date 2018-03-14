@@ -1,11 +1,11 @@
-_Instructions for KerbalVR v2.2.0 and above._
+_Instructions for KerbalVR v2.2.2 and above._
 
 # Setup
 
 We'll be using the following setup:
 
 * Windows 10 64-bit
-* Kerbal Space Program 64-bit (version 1.4)
+* Kerbal Space Program 64-bit (version 1.4.1)
 * HTC Vive with SteamVR beta (version 1520469824)
 
 If you're running 32-bit, the instructions are similar. Use your imagination and creativity.
