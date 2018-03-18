@@ -73,7 +73,7 @@ Okay guys and gals let's do this with baby steps:
 
 15. On the KSP main menu, lower-right corner, check that the version of KSP you are running is in fact version 1.4.1.
 
-![Main menu](https://imgur.com/D6vxdWu.png)
+![Main menu](https://imgur.com/3avJwzI.png)
 
 16. Load your game and start a flight. Enter IVA mode by pressing the **View** button on any of the kerbals on the lower-right of the interface.
 
