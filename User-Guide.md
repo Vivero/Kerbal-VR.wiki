@@ -15,14 +15,22 @@ Press `Enable VR` to enter the VAB or SPH in room-scale VR.
 
 ## Controls
 
+Use the **touchpads** on both controllers to move around the space.
+
 ![VAB controls](https://imgur.com/JljStTF.png)
 
 # IVA in Flight
 
-Look for the KerbalVr button on the top-right of the screen.
+Look for the KerbalVR button on the top-right of the screen.
 
-![Launch IVA app](https://imgur.com/wSDeWjE.png)
+![Launch IVA app](https://imgur.com/JHB8BAL.png)
+
+Press `Enable VR` to enter IVA in seated-mode VR.
+
+Press `Reset Headset Position` to re-center the headset to a new physical location.
 
 ## Controls
+
+Press the **Menu** button on the right controller to re-center the headset.
 
 ![IVA controls](https://imgur.com/GS1wpPW.png)
