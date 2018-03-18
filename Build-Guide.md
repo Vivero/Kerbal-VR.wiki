@@ -29,4 +29,4 @@ This project uses the following KSP assemblies:
 
 Documentation about the architecture of this plugin can be found here:
 
-[Class Diagram](https://drive.google.com/file/d/10wz_V0RVl4cjfwzyeAo6Gmn5W7ICwy8y/view?usp=sharing)
+[Design Notes](https://drive.google.com/file/d/10wz_V0RVl4cjfwzyeAo6Gmn5W7ICwy8y/view?usp=sharing)
