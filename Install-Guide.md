@@ -71,7 +71,7 @@ Okay guys and gals let's do this with baby steps:
 
 ![Run KSP](https://imgur.com/LlNQtca.png)
 
-15. On the KSP main menu, lower-right corner, check that the version of KSP you are running is in fact version 1.4.1.
+15. On the KSP main menu, lower-right corner, check that the version of KSP you are running is in fact version 1.4.2.
 
 ![Main menu](https://imgur.com/3avJwzI.png)
 
