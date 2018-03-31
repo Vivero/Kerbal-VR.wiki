@@ -17,7 +17,7 @@ Press `Enable VR` to enter the VAB or SPH in room-scale VR.
 
 Use the **touchpads** on both controllers to move around the space.
 
-![VAB controls](https://imgur.com/JljStTF.png)
+![VAB controls](https://i.imgur.com/NZ9Sws9.png)
 
 # IVA in Flight
 
@@ -33,4 +33,8 @@ Press `Reset Headset Position` to re-center the headset to a new physical locati
 
 Press the **Menu** button on the right controller to re-center the headset.
 
-![IVA controls](https://imgur.com/GS1wpPW.png)
+![IVA reset](https://i.imgur.com/CB07yK8.png)
+
+Click the **Trigger** on the right controller to interact with instruments in the IVA.
+
+![IVA controls](https://i.imgur.com/zmLpPMr.png)
