@@ -5,8 +5,8 @@ _Instructions for KerbalVR v2.2.2 and above._
 We'll be using the following setup:
 
 * Windows 10 64-bit
-* Kerbal Space Program 64-bit (version 1.4.1)
-* HTC Vive with SteamVR beta (version 1520469824)
+* Kerbal Space Program 64-bit (version 1.4.2)
+* HTC Vive with SteamVR beta (version 1522375663)
 
 If you're running 32-bit, the instructions are similar. Use your imagination and creativity.
 
@@ -62,7 +62,7 @@ Okay guys and gals let's do this with baby steps:
 
 ![Steam](https://imgur.com/zKMesZm.png)
 
-13. Make sure the little SteamVR window is open and everything looks normal. As of 2018-Mar-9 this mod is working with SteamVR beta version 1520469824. Your headset should be displaying the usual SteamVR home.
+13. Make sure the little SteamVR window is open and everything looks normal. As of 2018-Mar-31 this mod is working with SteamVR beta version 1522375663. Your headset should be displaying the usual SteamVR home.
 
 ![SteamVR](https://imgur.com/tysvXWy.png)
 ![SteamVR version](https://imgur.com/dWZqXU3.png)
