@@ -24,6 +24,7 @@ This project uses the following KSP assemblies:
 
 * Assembly-CSharp.dll
 * UnityEngine.dll
+* UnityEngine.UI.dll
 
 # Plugin Architecture
 
