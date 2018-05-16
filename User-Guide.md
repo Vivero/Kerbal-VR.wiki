@@ -1,3 +1,7 @@
+_This guide will be updated soon... some things are outdated/missing_
+
+---
+
 The KerbalVR button on the application launcher is available in the following modes:
 - **IVA**, during any flight
 - **VAB**
