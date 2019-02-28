@@ -56,7 +56,19 @@ Okay guys and gals let's do this with baby steps:
 
 11. In the **Target** field, place your cursor to the very end of the text, press the spacebar on your keyboard, then type `-force-d3d12`. In my case, it will now say `C:\KSP_win64\KSP_x64.exe -force-d3d12`. Hit **OK**.
 
+    **If this step didn't work, keep reading!**
+
 ![Edit shortcut Target](https://imgur.com/2CuGWKW.png)
+
+If you got an error message similar to this...
+
+![Edit shortcut error](https://imgur.com/SLEWoJ9.png)
+
+...then you probably have spaces in your path to the KSP directory (looking at you, Steam users). You will need to use double-quotes in the **Target** field, for example:
+
+    "C:\Program Files (x86)\Steam\steamapps\common\Kerbal Space Program\KSP_x64.exe" -force-d3d12
+
+Notice I put double-quotes around the full path to the executable, and added `-force-d3d12` *outside* the double-quotes.
 
 12. Start Steam, and run SteamVR.
 
