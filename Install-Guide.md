@@ -5,8 +5,8 @@ _Instructions for KerbalVR v2.2.2 and above._
 We'll be using the following setup:
 
 * Windows 10 64-bit
-* Kerbal Space Program 64-bit (version 1.4.3)
-* HTC Vive with SteamVR beta (version 1528321160)
+* Kerbal Space Program 64-bit
+* HTC Vive with SteamVR beta
 
 If you're running 32-bit, the instructions are similar. Use your imagination and creativity.
 
@@ -22,7 +22,7 @@ Okay guys and gals let's do this with baby steps:
 
 ![KerbalVR GameData](https://imgur.com/79O1Wkc.png)
 
-3. Type in or browse to the root directory of your KSP installation. In my case, it's `C:\KSP_win64\`. If your KSP is installed through Steam, you might find this somewhere in `C:\Program Files (x86)\Steam\steamapps\common\Kerbal Space Program`, I don't actually know. Hit **OK**.
+3. Type in or browse to the root directory of your KSP installation. In my case, it's `C:\KSP_win64\`. If your KSP is installed through Steam, you might find this somewhere in `C:\Program Files (x86)\Steam\steamapps\common\Kerbal Space Program`. Hit **OK**.
 
 ![KerbalVR extract GameData](https://imgur.com/DyfmTxQ.png)
 
@@ -100,7 +100,3 @@ Notice I put double-quotes around the full path to the executable, and added `-f
 ![IVA mode](https://imgur.com/wSDeWjE.png)
 
 That's it. If these steps didn't work for you, I don't know how to help you. Good luck!
-
-----
-
-**Note:** While VR is enabled, the regular Kerbal Space Program window on your PC monitor will appear to be hung and locked up, maybe rendering funny things, although the interface still responds. This is **intended behavior** in order to improve VR performance.
