@@ -74,7 +74,7 @@ Notice I put double-quotes around the full path to the executable, and added `-f
 
 ![Steam](https://imgur.com/zKMesZm.png)
 
-13. Make sure the little SteamVR window is open and everything looks normal. As of 2018-Jun-7 this mod is working with SteamVR beta version 1528321160. Your headset should be displaying the usual SteamVR home.
+13. Make sure the little SteamVR window is open and everything looks normal. As of 2019-Jun-10 this mod is working with SteamVR version 1.5.6 (1559872573). Your headset should be displaying the usual SteamVR home.
 
 ![SteamVR](https://imgur.com/tysvXWy.png)
 ![SteamVR version](https://imgur.com/dWZqXU3.png)
@@ -83,7 +83,7 @@ Notice I put double-quotes around the full path to the executable, and added `-f
 
 ![Run KSP](https://imgur.com/LlNQtca.png)
 
-15. On the KSP main menu, lower-right corner, check that the version of KSP you are running is in fact version 1.4.3.
+15. On the KSP main menu, lower-right corner, check that the version of KSP you are running is in fact version 1.7.1.
 
 ![Main menu](https://imgur.com/3avJwzI.png)
 
