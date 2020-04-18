@@ -82,11 +82,11 @@ That's it. If these steps didn't work for you, I don't know how to help you. Goo
 -------------------
 
 
-# Installation Guide for KerbalVR v2.2.2 through v3.2.4
+## Old Installation Guide for KerbalVR Versions v2.2.2 - v3.2.4
 
-Okay guys and gals let's do this with baby steps:
+These instructions are meant to work with KSP 1.7 and below.
 
-1. Download the latest KerbalVR version from the [releases page](https://github.com/Vivero/Kerbal-VR/releases).
+1. Download KerbalVR version 3.2.4 from the [releases page](https://github.com/Vivero/Kerbal-VR/releases/tag/v3.2.4).
 
 ![KerbalVR download](https://imgur.com/RDgwzdI.png)
 
