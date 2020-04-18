@@ -1,12 +1,12 @@
 # Windows Build
 
-* Download and install Microsoft Visual Studio 2017
+* Download and install Microsoft Visual Studio 2019
 * Clone the KerbalVR repository
 * Open KerbalVR.sln
 
 ## Project Info
 
-This project targets the **.NET 3.5** Framework.
+This project targets the **.NET 4.0** Framework.
 
 ## Kerbal Space Program Assemblies
 
@@ -24,7 +24,18 @@ This project uses the following KSP assemblies:
 
 * Assembly-CSharp.dll
 * UnityEngine.dll
+* UnityEngine.AnimationModule.dll
+* UnityEngine.AssetBundleModule.dll
+* UnityEngine.AudioModule.dll
+* UnityEngine.CoreModule.dll
+* UnityEngine.ImageConversionModule.dll
+* UnityEngine.IMGUIModule.dll
+* UnityEngine.InputLegacyModule.dll
+* UnityEngine.JSONSerializeModule.dll
+* UnityEngine.PhysicsModule.dll
+* UnityEngine.TextRenderingModule.dll
 * UnityEngine.UI.dll
+* UnityEngine.VRModule.dll
 
 # Plugin Architecture
 
