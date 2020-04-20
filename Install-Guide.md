@@ -31,7 +31,7 @@ Okay guys and gals let's do this with baby steps:
 
 4. **Let's verify everything is correctly installed!** Open up a File Explorer window, and navigate to the root of your KSP installation. Navigate to the `GameData` folder.
 
-![Verify GameData](https://imgur.com/b9dHSik.png)
+![Verify GameData](https://imgur.com/wZo1Qd8.png)
 
 5. Check to make sure you see a `KerbalVR` folder. Go into it.
 
