@@ -1,6 +1,6 @@
 Welcome to the KerbalVR wiki!
 
-For installation instructions, see the [[Install Guide (Latest)]].
+For installation instructions, see the [[Install Guide]].
 
 For instructions on how to use the mod, see the [[User Guide]].
 
