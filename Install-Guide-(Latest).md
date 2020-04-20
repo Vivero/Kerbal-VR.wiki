@@ -2,7 +2,7 @@ _Instructions for KerbalVR v3.2.5+ and KSP 1.9+_
 
 This is untested (and likely not working) for KSP 1.8.x.
 
-For KSP 1.7.x and below, see the [legacy instructions]().
+For KSP 1.7.x and below, see the [legacy instructions](https://github.com/Vivero/Kerbal-VR/wiki/Install-Guide-(Legacy)).
 
 # Setup
 
